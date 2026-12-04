@@ -1,0 +1,11 @@
+# Date : 2026-12-04T19:58:11+01:00
+# Commande : openssl x509 -in secrets/mail/mail.crt -noout -subject -issuer -dates -ext subjectAltName
+
+subject=CN=mail.organisation-a.test
+issuer=O=Laboratoire, CN=CA locale organisation-a.test
+notBefore=Dec  4 18:58:11 2026 GMT
+notAfter=Mar  4 18:58:11 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:mail.organisation-a.test, DNS:ns1.organisation-a.test
+
+# Code retour : 0

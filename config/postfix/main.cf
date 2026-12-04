@@ -1,0 +1,38 @@
+# Identité du serveur
+myhostname = mail.organisation-a.test
+mydomain = organisation-a.test
+myorigin = $mydomain
+mydestination = localhost
+inet_interfaces = all
+inet_protocols = ipv4
+mynetworks = 127.0.0.0/8
+smtpd_banner = $myhostname ESMTP
+smtpd_helo_required = yes
+biff = no
+append_dot_mydomain = no
+maillog_file = /dev/stdout
+
+# Domaine virtuel, livraison par Dovecot (LMTP)
+virtual_mailbox_domains = organisation-a.test
+virtual_mailbox_maps = texthash:/etc/postfix/vmailbox
+virtual_transport = lmtp:unix:private/dovecot-lmtp
+
+# Authentification déléguée à Dovecot (activée seulement sur le port 587)
+smtpd_sasl_type = dovecot
+smtpd_sasl_path = private/auth
+smtpd_sasl_security_options = noanonymous
+
+# TLS
+smtpd_tls_cert_file = /etc/ssl/mail/mail.crt
+smtpd_tls_key_file = /etc/ssl/mail/mail.key
+smtpd_tls_security_level = may
+smtpd_tls_auth_only = yes
+smtpd_tls_protocols = >=TLSv1.2
+smtpd_tls_loglevel = 1
+smtp_tls_security_level = may
+smtp_tls_CAfile = /etc/ssl/mail/ca-bundle.crt
+smtp_tls_loglevel = 1
+
+# Contrôle d'accès : port 25 réservé au tailnet, pas de relais
+smtpd_client_restrictions = check_client_access cidr:/etc/postfix/reseaux_autorises.cidr, reject
+smtpd_relay_restrictions = permit_mynetworks, reject_unauth_destination

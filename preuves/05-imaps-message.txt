@@ -1,0 +1,20 @@
+Return-Path: <alice@organisation-a.test>
+Delivered-To: bob@organisation-a.test
+Received: from mail.organisation-a.test
+	by mail.organisation-a.test with LMTP
+	id TGmCMqcUE2vJAAAAuHGvAg
+	(envelope-from <alice@organisation-a.test>)
+	for <bob@organisation-a.test>; Fri, 04 Dec 2026 19:29:43 +0000
+Received: from Organisation-A (unknown [100.99.134.119])
+	by mail.organisation-a.test (Postfix) with ESMTPSA id C791210A124
+	for <bob@organisation-a.test>; Fri,  4 Dec 2026 19:29:43 +0000 (UTC)
+Date: Fri, 04 Dec 2026 20:29:43 +0100
+To: bob@organisation-a.test
+From: alice@organisation-a.test
+Subject: Test local A
+Message-Id: <20261204202943.068819@Organisation-A>
+X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+
+Bonjour Bob
+
+
