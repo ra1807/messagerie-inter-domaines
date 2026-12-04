@@ -1,0 +1,108 @@
+# Date : 2026-12-04T20:34:10+01:00
+# Commande : swaks --server 100.99.134.119 --port 587 --tls --from intrus@organisation-a.test --to cible@exemple-tiers.test
+
+Username: === Trying 100.99.134.119:587...
+=== Connected to 100.99.134.119.
+<-  220 mail.organisation-a.test ESMTP
+ -> EHLO Organisation-A
+<-  250-mail.organisation-a.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> STARTTLS
+<-  220 2.0.0 Ready to start TLS
+=== TLS started with cipher TLSv1.3:TLS_AES_256_GCM_SHA384:256
+=== TLS client certificate not requested and not sent
+=== TLS no client certificate set
+=== TLS peer[0]   subject=[/CN=mail.organisation-a.test]
+===               commonName=[mail.organisation-a.test], subjectAltName=[DNS:mail.organisation-a.test, DNS:ns1.organisation-a.test] notAfter=[2027-03-04T18:58:11Z]
+=== TLS peer certificate failed CA verification (unable to get local issuer certificate), failed host verification (using host 100.99.134.119 to verify)
+ ~> EHLO Organisation-A
+<~  250-mail.organisation-a.test
+<~  250-PIPELINING
+<~  250-SIZE 10240000
+<~  250-VRFY
+<~  250-ETRN
+<~  250-AUTH PLAIN LOGIN
+<~  250-ENHANCEDSTATUSCODES
+<~  250-8BITMIME
+<~  250-DSN
+<~  250 CHUNKING
+ ~> AUTH LOGIN
+<~  334 VXNlcm5hbWU6
+ ~> Y2libGVAZXhlbXBsZS10aWVycy50ZXN0
+<~  334 UGFzc3dvcmQ6
+ ~> WnJ1TWZMLzh6WnY5Q2Q0TA==
+<~* 535 5.7.8 Error: authentication failed: (reason unavailable)
+ ~> AUTH PLAIN AGNpYmxlQGV4ZW1wbGUtdGllcnMudGVzdABacnVNZkwvOHpadjlDZDRM
+<~* 535 5.7.8 Error: authentication failed: (reason unavailable)
+*** No authentication type succeeded
+ ~> QUIT
+<~  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 28
+# Date : 2026-12-04T20:38:00+01:00
+# Commande : swaks --server 100.99.134.119 --port 587 --tls --auth NONE --from intrus@organisation-a.test --to cible@exemple-tiers.test --quit-after RCPT
+
+*** NONE is not a recognized auth type, skipping
+*** No auth types supported
+
+# Code retour : 10
+# Date : 2026-12-04T20:38:34+01:00
+# Commande : swaks --server 100.99.134.119 --port 587 --tls --no-auth --from intrus@organisation-a.test --to cible@exemple-tiers.test --quit-after RCPT
+
+Username: # Date : 2026-12-04T20:39:00+01:00
+# Commande : swaks --server 100.99.134.119 --port 587 --tls --from intrus@organisation-a.test --to cible@exemple-tiers.test --quit-after RCPT --protocol ESMTP
+
+Username: # Date : 2026-12-04T20:41:09+01:00
+# Commande : swaks --server 100.99.134.119 --port 587 --tls --from intrus@organisation-a.test --to cible@exemple-tiers.test --quit-after RCPT
+
+=== Trying 100.99.134.119:587...
+=== Connected to 100.99.134.119.
+<-  220 mail.organisation-a.test ESMTP
+ -> EHLO Organisation-A
+<-  250-mail.organisation-a.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> STARTTLS
+<-  220 2.0.0 Ready to start TLS
+=== TLS started with cipher TLSv1.3:TLS_AES_256_GCM_SHA384:256
+=== TLS client certificate not requested and not sent
+=== TLS no client certificate set
+=== TLS peer[0]   subject=[/CN=mail.organisation-a.test]
+===               commonName=[mail.organisation-a.test], subjectAltName=[DNS:mail.organisation-a.test, DNS:ns1.organisation-a.test] notAfter=[2027-03-04T18:58:11Z]
+=== TLS peer certificate failed CA verification (unable to get local issuer certificate), failed host verification (using host 100.99.134.119 to verify)
+ ~> EHLO Organisation-A
+<~  250-mail.organisation-a.test
+<~  250-PIPELINING
+<~  250-SIZE 10240000
+<~  250-VRFY
+<~  250-ETRN
+<~  250-AUTH PLAIN LOGIN
+<~  250-ENHANCEDSTATUSCODES
+<~  250-8BITMIME
+<~  250-DSN
+<~  250 CHUNKING
+ ~> MAIL FROM:<intrus@organisation-a.test>
+<~  250 2.1.0 Ok
+ ~> RCPT TO:<cible@exemple-tiers.test>
+<~* 554 5.7.1 <unknown[100.99.134.119]>: Client host rejected: Access denied
+ ~> QUIT
+<~  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 24

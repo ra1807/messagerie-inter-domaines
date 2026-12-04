@@ -1,0 +1,7 @@
+# Date : 2026-12-04T20:43:43+01:00
+# Commande : docker compose exec mail postconf mynetworks smtpd_relay_restrictions
+
+mynetworks = 127.0.0.0/8
+smtpd_relay_restrictions = permit_mynetworks, reject_unauth_destination
+
+# Code retour : 0

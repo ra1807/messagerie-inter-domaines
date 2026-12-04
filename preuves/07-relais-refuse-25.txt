@@ -1,0 +1,23 @@
+# Date : 2026-12-04T20:32:19+01:00
+# Commande : swaks --server 100.99.134.119 --port 25 --from intrus@organisation-a.test --to cible@exemple-tiers.test --header Subject: Test relais
+
+Username: === Trying 100.99.134.119:25...
+=== Connected to 100.99.134.119.
+<-  220 mail.organisation-a.test ESMTP
+ -> EHLO Organisation-A
+<-  250-mail.organisation-a.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+*** Host did not advertise authentication
+ -> QUIT
+<-  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 28
