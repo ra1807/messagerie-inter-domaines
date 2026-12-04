@@ -1,0 +1,55 @@
+# Date : 2026-12-05T00:32:25+01:00
+# Commande : swaks --server 100.99.134.119 --port 25 --from test@organisation-b.test --to alice@organisation-a.test --header Subject: Test EICAR --body Fichier de test en pièce jointe --attach-type application/octet-stream --attach-name eicar.com.txt --attach @/tmp/eicar.com.txt
+
+=== Trying 100.99.134.119:25...
+=== Connected to 100.99.134.119.
+<-  220 mail.organisation-a.test ESMTP
+ -> EHLO Organisation-A
+<-  250-mail.organisation-a.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> MAIL FROM:<test@organisation-b.test>
+<-  250 2.1.0 Ok
+ -> RCPT TO:<alice@organisation-a.test>
+<-  250 2.1.5 Ok
+ -> DATA
+<-  354 End data with <CR><LF>.<CR><LF>
+ -> Date: Sat, 05 Dec 2026 00:32:25 +0100
+ -> To: alice@organisation-a.test
+ -> From: test@organisation-b.test
+ -> Subject: Test EICAR
+ -> Message-Id: <20261205003225.087841@Organisation-A>
+ -> X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+ -> MIME-Version: 1.0
+ -> Content-Type: multipart/mixed; boundary="----=_MIME_BOUNDARY_000_87841"
+ -> 
+ -> ------=_MIME_BOUNDARY_000_87841
+ -> Content-Type: text/plain
+ -> 
+ -> Fichier de test en pièce jointe
+ -> ------=_MIME_BOUNDARY_000_87841
+ -> Content-Type: application/octet-stream; name="eicar.com.txt"
+ -> Content-Description: eicar.com.txt
+ -> Content-Disposition: attachment; filename="eicar.com.txt"
+ -> Content-Transfer-Encoding: BASE64
+ -> 
+ -> WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNU
+ -> LUZJTEUhJEgrSCoK
+ -> 
+ -> ------=_MIME_BOUNDARY_000_87841--
+ -> 
+ -> 
+ -> .
+<-  250 2.7.0 Ok, discarded, id=00559-02 - INFECTED: Eicar-Signature
+ -> QUIT
+<-  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 0

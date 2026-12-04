@@ -1,0 +1,6 @@
+# Date : 2026-12-05T00:32:25+01:00
+# Commande : docker compose exec mail ls -l /var/vmail/organisation-a.test/alice/Maildir/new
+
+ls: cannot access '/var/vmail/organisation-a.test/alice/Maildir/new': No such file or directory
+
+# Code retour : 2

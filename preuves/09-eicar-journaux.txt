@@ -1,0 +1,41 @@
+mail-a  | Dec 04 23:30:37 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:30:37 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:30:37 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:30:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<V85yQ9dhWMJ/AAAB>
+mail-a  | Dec 04 23:30:52 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:30:52 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:30:52 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:30:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<+R9YRNdh4uR/AAAB>
+mail-a  | Dec 04 23:31:07 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:07 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:07 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:31:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<L689RddhJLB/AAAB>
+mail-a  | Dec 04 23:31:22 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:22 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:22 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:31:22 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<0wYjRtdhhqR/AAAB>
+mail-a  | Dec 04 23:31:37 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:37 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:37 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:31:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<bWMIR9dhCpR/AAAB>
+mail-a  | Dec  4 23:31:37 mail.organisation-a.test /usr/sbin/amavisd[37]: sd_notify (no socket): STATUS=Starting child process(es), ready for work.
+mail-a  | Dec 04 23:31:52 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:52 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:31:52 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:31:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<h+ztR9dhMKV/AAAB>
+mail-a  | Dec  4 23:31:52 mail.organisation-a.test /usr/sbin/amavisd[37]: sd_notify (no socket): STATUS=Starting child process(es), ready for work.
+mail-a  | Dec 04 23:32:07 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:32:07 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:32:07 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:32:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<FjrTSNdhtIx/AAAB>
+mail-a  | Dec  4 23:32:07 mail.organisation-a.test /usr/sbin/amavisd[559]: (00559-01) extra modules loaded: Amavis/Out/SMTP/Session.pm
+mail-a  | Dec 04 23:32:22 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:32:22 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:32:22 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:32:22 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<4564SddhlNx/AAAB>
+mail-a  | Dec  4 23:32:22 mail.organisation-a.test /usr/sbin/amavisd[570]: (00570-01) extra modules loaded: Amavis/Out/SMTP/Session.pm
+mail-a  | Dec 04 23:32:25 mail postfix/smtpd[159]: connect from unknown[100.99.134.119]
+mail-a  | Dec 04 23:32:25 mail postfix/smtpd[159]: NOQUEUE: client=unknown[100.99.134.119]
+mail-a  | Fri Dec  4 23:32:25 2026 -> /var/lib/amavis/tmp/amavis-20261204T233225-00559-OGWSVGeX/parts/p002: Eicar-Signature FOUND
+mail-a  | Dec 04 23:32:25 mail postfix/smtpd[159]: proxy-accept: END-OF-MESSAGE: 250 2.7.0 Ok, discarded, id=00559-02 - INFECTED: Eicar-Signature; from=<test@organisation-b.test> to=<alice@organisation-a.test> proto=ESMTP helo=<Organisation-A>
+mail-a  | Dec 04 23:32:25 mail postfix/smtpd[159]: disconnect from unknown[100.99.134.119] ehlo=1 mail=1 rcpt=1 data=1 quit=1 commands=5

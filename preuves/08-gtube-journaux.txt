@@ -1,0 +1,36 @@
+mail-a  | Dec 04 23:27:22 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:22 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:22 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:27:22 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<V+/LN9dhlJF/AAAB>
+mail-a  | Dec 04 23:27:37 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:37 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:37 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:27:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<WESxONdhruh/AAAB>
+mail-a  | Dec 04 23:27:52 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:52 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:27:52 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:27:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<x5CWOddhKrx/AAAB>
+mail-a  | Dec 04 23:28:07 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:07 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:07 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:28:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<1BR8Otdhpr1/AAAB>
+mail-a  | Dec 04 23:28:22 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:22 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:22 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:28:22 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<M7lhO9dhbIx/AAAB>
+mail-a  | Dec 04 23:28:37 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:37 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:37 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:28:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<8Q5HPNdhNuJ/AAAB>
+mail-a  | Dec 04 23:28:52 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:52 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:28:52 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:28:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<f4IsPddhRJN/AAAB>
+mail-a  | Dec 04 23:29:07 mail postfix/smtpd[159]: connect from localhost[127.0.0.1]
+mail-a  | Dec 04 23:29:07 mail postfix/smtpd[159]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-a  | Dec 04 23:29:07 mail postfix/smtpd[159]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-a  | Dec 04 23:29:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<VSASPtdhbox/AAAB>
+mail-a  | Dec 04 23:29:13 mail postfix/smtpd[159]: connect from unknown[100.99.134.119]
+mail-a  | Dec 04 23:29:14 mail postfix/smtpd[159]: NOQUEUE: client=unknown[100.99.134.119]
+mail-a  | Dec 04 23:29:14 mail postfix/smtpd[159]: proxy-reject: END-OF-MESSAGE: 554 5.7.0 Reject, id=00149-15 - spam; from=<test@organisation-b.test> to=<alice@organisation-a.test> proto=ESMTP helo=<Organisation-A>
+mail-a  | Dec 04 23:29:14 mail postfix/smtpd[159]: disconnect from unknown[100.99.134.119] ehlo=1 mail=1 rcpt=1 data=0/1 quit=1 commands=4/5

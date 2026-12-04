@@ -41,11 +41,11 @@ services:
     networks:
       - lan
     healthcheck:
-      test: ['CMD-SHELL', 'nc -z localhost 25 && nc -z localhost 993']
+      test: ['CMD-SHELL', 'nc -z localhost 25 && nc -z localhost 993 && nc -z 127.0.0.1 10024']
       interval: 15s
       timeout: 5s
       retries: 5
-
+      start_period: 90s
 networks:
   lan:
     ipam:
