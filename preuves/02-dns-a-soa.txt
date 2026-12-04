@@ -1,0 +1,6 @@
+# Date : 2026-12-04T18:25:34+01:00
+# Commande : dig @100.99.134.119 organisation-a.test SOA +short
+
+ns1.organisation-a.test. admin.organisation-a.test. 2026113001 3600 900 604800 300
+
+# Code retour : 0

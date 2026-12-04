@@ -1,0 +1,6 @@
+# Date : 2026-12-04T18:25:47+01:00
+# Commande : dig @100.99.134.119 organisation-a.test NS +short
+
+ns1.organisation-a.test.
+
+# Code retour : 0

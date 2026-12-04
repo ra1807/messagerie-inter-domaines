@@ -1,0 +1,7 @@
+.env
+secrets/
+certs/*.srl
+config/dovecot/users
+config/bind9/named.conf.local
+config/bind9/zones/db.organisation-a.test
+eicar*

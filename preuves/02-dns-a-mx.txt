@@ -1,0 +1,6 @@
+# Date : 2026-12-04T18:25:59+01:00
+# Commande : dig @100.99.134.119 organisation-a.test MX +short
+
+10 mail.organisation-a.test.
+
+# Code retour : 0

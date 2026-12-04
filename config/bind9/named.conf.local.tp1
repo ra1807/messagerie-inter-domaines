@@ -1,0 +1,12 @@
+zone "organisation-a.test" {
+    type primary;
+    file "/etc/bind/zones/db.organisation-a.test";
+    allow-transfer { ${TS_IP_B}; };
+    also-notify { ${TS_IP_B}; };
+};
+
+zone "organisation-b.test" {
+    type secondary;
+    primaries { ${TS_IP_B}; };
+    file "/var/cache/bind/db.organisation-b.test";
+};

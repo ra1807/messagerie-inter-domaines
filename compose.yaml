@@ -1,0 +1,27 @@
+name: messagerie-a
+services:
+  dns:
+    build: ./docker/dns
+    container_name: dns-a
+    restart: unless-stopped
+    ports:
+      - ${TS_IP_A}:53:53/udp
+      - ${TS_IP_A}:53:53/tcp
+    volumes:
+      - ./config/bind9:/etc/bind:ro
+      - bind-cache:/var/cache/bind
+    networks:
+      lan:
+        ipv4_address: 172.30.0.53
+    healthcheck:
+      test: ['CMD', 'dig', '@127.0.0.1', 'organisation-a.test', 'SOA', '+short']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+networks:
+  lan:
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
+volumes:
+  bind-cache:

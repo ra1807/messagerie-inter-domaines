@@ -1,0 +1,11 @@
+$TTL 300
+@       IN SOA  ns1.organisation-a.test. admin.organisation-a.test. (
+                2026113001 ; numéro de série : à incrémenter à chaque modification
+                3600       ; refresh
+                900        ; retry
+                604800     ; expire
+                300 )      ; TTL négatif
+        IN NS   ns1.organisation-a.test.
+        IN MX   10 mail.organisation-a.test.
+ns1     IN A    ${TS_IP_A}
+mail    IN A    ${TS_IP_A}
