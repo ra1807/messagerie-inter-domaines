@@ -1,5 +1,6 @@
-# Date : 2026-12-05T00:59:08+01:00
+# Date : 2026-12-05T01:01:46+01:00
 # Commande : dig @127.0.0.1 mail.organisation-b.test A +short
 
+127.0.0.1
 
 # Code retour : 0

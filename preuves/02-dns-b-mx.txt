@@ -1,5 +1,6 @@
-# Date : 2026-12-05T00:59:07+01:00
+# Date : 2026-12-05T01:01:46+01:00
 # Commande : dig @127.0.0.1 organisation-b.test MX +short
 
+10 mail.organisation-b.test.
 
 # Code retour : 0
