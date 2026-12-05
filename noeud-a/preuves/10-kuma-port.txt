@@ -1,0 +1,35 @@
+# Date : 2026-12-05T22:36:31+01:00
+# Commande : sudo ss -lntp
+
+State  Recv-Q Send-Q                          Local Address:Port  Peer Address:PortProcess                                   
+LISTEN 0      4096                                127.0.0.1:35971      0.0.0.0:*    users:(("containerd",pid=1724,fd=14))    
+LISTEN 0      4096                           100.99.134.119:53         0.0.0.0:*    users:(("docker-proxy",pid=170548,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:25         0.0.0.0:*    users:(("docker-proxy",pid=170723,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:587        0.0.0.0:*    users:(("docker-proxy",pid=170736,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:993        0.0.0.0:*    users:(("docker-proxy",pid=170748,fd=7)) 
+LISTEN 0      4096                               127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=451,fd=19))
+LISTEN 0      4096                                127.0.0.1:631        0.0.0.0:*    users:(("cupsd",pid=90015,fd=7))         
+LISTEN 0      4096                100.99.134.119%tailscale0:63289      0.0.0.0:*    users:(("tailscaled",pid=1706,fd=23))    
+LISTEN 0      4096                            127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=451,fd=17))
+LISTEN 0      4096                                    [::1]:631           [::]:*    users:(("cupsd",pid=90015,fd=6))         
+LISTEN 0      4096   [fd7a:115c:a1e0::2401:86f8]%tailscale0:63174         [::]:*    users:(("tailscaled",pid=1706,fd=24))    
+
+# Code retour : 0
+# Date : 2026-12-05T22:41:46+01:00
+# Commande : sudo ss -lntp
+
+State  Recv-Q Send-Q                          Local Address:Port  Peer Address:PortProcess                                   
+LISTEN 0      4096                                127.0.0.1:35971      0.0.0.0:*    users:(("containerd",pid=1724,fd=14))    
+LISTEN 0      4096                           100.99.134.119:53         0.0.0.0:*    users:(("docker-proxy",pid=170548,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:25         0.0.0.0:*    users:(("docker-proxy",pid=170723,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:587        0.0.0.0:*    users:(("docker-proxy",pid=170736,fd=7)) 
+LISTEN 0      4096                           100.99.134.119:993        0.0.0.0:*    users:(("docker-proxy",pid=170748,fd=7)) 
+LISTEN 0      4096                               127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=451,fd=19))
+LISTEN 0      4096                                127.0.0.1:631        0.0.0.0:*    users:(("cupsd",pid=90015,fd=7))         
+LISTEN 0      4096                           100.99.134.119:3001       0.0.0.0:*    users:(("docker-proxy",pid=176762,fd=7)) 
+LISTEN 0      4096                100.99.134.119%tailscale0:63289      0.0.0.0:*    users:(("tailscaled",pid=1706,fd=23))    
+LISTEN 0      4096                            127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=451,fd=17))
+LISTEN 0      4096                                    [::1]:631           [::]:*    users:(("cupsd",pid=90015,fd=6))         
+LISTEN 0      4096   [fd7a:115c:a1e0::2401:86f8]%tailscale0:63174         [::]:*    users:(("tailscaled",pid=1706,fd=24))    
+
+# Code retour : 0

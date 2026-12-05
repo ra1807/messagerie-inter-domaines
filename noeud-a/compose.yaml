@@ -1,6 +1,16 @@
 name: messagerie-a
 
 services:
+  kuma:
+    image: louislam/uptime-kuma:1
+    container_name: kuma-a
+    restart: unless-stopped
+    ports:
+      - ${TS_IP_A}:3001:3001
+    volumes:
+      - kuma-data:/app/data
+    networks:
+      - lan
   dns:
     build: ./docker/dns
     container_name: dns-a
@@ -55,3 +65,4 @@ networks:
 volumes:
   bind-cache:
   maildata:
+  kuma-data:
