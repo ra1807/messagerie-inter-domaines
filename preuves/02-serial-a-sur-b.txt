@@ -1,0 +1,18 @@
+# Date : 2026-12-05T02:38:29+01:00
+# Commande : dig @100.89.35.126 organisation-a.test SOA
+
+;; communications error to 100.89.35.126#53: connection refused
+;; communications error to 100.89.35.126#53: connection refused
+;; communications error to 100.89.35.126#53: connection refused
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.89.35.126 organisation-a.test SOA
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+
+# Code retour : 9
+# Date : 2026-12-05T02:47:26+01:00
+# Commande : dig @100.89.35.126 organisation-a.test SOA +short
+
+
+# Code retour : 0

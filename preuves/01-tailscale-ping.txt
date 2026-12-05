@@ -1,0 +1,8 @@
+# Date : 2026-12-05T02:46:50+01:00
+# Commande : tailscale ping --until-direct=false -c 3 noeud-a
+
+pong from noeud-a (100.99.134.119) via DERP(mad) in 108ms
+pong from noeud-a (100.99.134.119) via DERP(mad) in 268ms
+pong from noeud-a (100.99.134.119) via DERP(mad) in 227ms
+
+# Code retour : 0

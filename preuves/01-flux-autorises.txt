@@ -1,0 +1,7 @@
+# Date : 2026-12-05T02:47:24+01:00
+# Commande : ./scripts/verifier-flux.sh
+
+Connection to 100.99.134.119 25 port [tcp/smtp] succeeded!
+Connection to 100.99.134.119 53 port [tcp/domain] succeeded!
+
+# Code retour : 0

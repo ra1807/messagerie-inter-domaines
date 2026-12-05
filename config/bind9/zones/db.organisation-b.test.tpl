@@ -1,6 +1,6 @@
 $TTL 300
 @ IN SOA ns1.organisation-b.test. admin.organisation-b.test. (
-    2026120401 ; numéro de série : à incrémenter à chaque modification
+    2026120501 ; numéro de série : à incrémenter à chaque modification
     3600 ; refresh
     900 ; retry
     604800 ; expire

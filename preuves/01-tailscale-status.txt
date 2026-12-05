@@ -1,0 +1,7 @@
+# Date : 2026-12-05T02:46:50+01:00
+# Commande : ./scripts/statut-tailscale.sh
+
+100.89.35.126   noeud-b-1  compte-masque  linux  -                                     
+100.99.134.119  noeud-a    compte-masque        linux  active; relay "mad", tx 3616 rx 3816  
+
+# Code retour : 0

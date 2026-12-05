@@ -1,0 +1,25 @@
+# Date : 2026-12-05T02:38:28+01:00
+# Commande : bash -c
+
+bash: -c : l'option nécessite un argument
+
+# Code retour : 2
+# Date : 2026-12-05T02:38:29+01:00
+# Commande : bash -c
+
+bash: -c : l'option nécessite un argument
+
+# Code retour : 2
+# Date : 2026-12-05T02:47:24+01:00
+# Commande : ./scripts/verifier-dns-croise.sh
+
+== serveur 100.89.35.126
+ns1.organisation-b.test.
+10 mail.organisation-b.test.
+100.89.35.126
+== serveur 100.99.134.119
+ns1.organisation-a.test.
+10 mail.organisation-a.test.
+100.99.134.119
+
+# Code retour : 0
