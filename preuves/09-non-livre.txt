@@ -1,4 +1,4 @@
-# Date : 2026-12-05T02:01:24+01:00
+# Date : 2026-12-05T02:03:07+01:00
 # Commande : docker compose exec mail grep -rl Test EICAR /var/vmail/organisation-b.test/carole/Maildir
 
 

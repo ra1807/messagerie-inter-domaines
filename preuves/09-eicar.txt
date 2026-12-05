@@ -1,6 +1,55 @@
-# Date : 2026-12-05T02:01:23+01:00
+# Date : 2026-12-05T02:03:03+01:00
 # Commande : swaks --server 127.0.0.1 --port 25 --from test@organisation-a.test --to carole@organisation-b.test --header Subject: Test EICAR --body Fichier de test en piece jointe --attach-type application/octet-stream --attach-name eicar.com.txt --attach @/tmp/eicar.com.txt
 
-*** Option processing error: file /tmp/eicar.com.txt not openable for option attach (No such file or directory)
+=== Trying 127.0.0.1:25...
+=== Connected to 127.0.0.1.
+<-  220 mail.organisation-b.test ESMTP
+ -> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<-  250-mail.organisation-b.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> MAIL FROM:<test@organisation-a.test>
+<-  250 2.1.0 Ok
+ -> RCPT TO:<carole@organisation-b.test>
+<-  250 2.1.5 Ok
+ -> DATA
+<-  354 End data with <CR><LF>.<CR><LF>
+ -> Date: Sat, 05 Dec 2026 02:03:03 +0100
+ -> To: carole@organisation-b.test
+ -> From: test@organisation-a.test
+ -> Subject: Test EICAR
+ -> Message-Id: <20261205020303.088015@amine-HP-EliteBook-830-G7-Notebook-PC>
+ -> X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+ -> MIME-Version: 1.0
+ -> Content-Type: multipart/mixed; boundary="----=_MIME_BOUNDARY_000_88015"
+ -> 
+ -> ------=_MIME_BOUNDARY_000_88015
+ -> Content-Type: text/plain
+ -> 
+ -> Fichier de test en piece jointe
+ -> ------=_MIME_BOUNDARY_000_88015
+ -> Content-Type: application/octet-stream; name="eicar.com.txt"
+ -> Content-Description: eicar.com.txt
+ -> Content-Disposition: attachment; filename="eicar.com.txt"
+ -> Content-Transfer-Encoding: BASE64
+ -> 
+ -> WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNU
+ -> LUZJTEUhJEgrSCo=
+ -> 
+ -> ------=_MIME_BOUNDARY_000_88015--
+ -> 
+ -> 
+ -> .
+<-  250 2.7.0 Ok, discarded, id=00574-03 - INFECTED: Eicar-Test-Signature
+ -> QUIT
+<-  221 2.0.0 Bye
+=== Connection closed with remote host.
 
-# Code retour : 1
+# Code retour : 0
