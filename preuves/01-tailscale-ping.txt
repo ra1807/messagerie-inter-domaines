@@ -1,0 +1,27 @@
+# Date : 2026-12-05T02:29:28+01:00
+# Commande : tailscale ping -c 3 noeud-b
+
+error looking up IP of "noeud-b": lookup noeud-b on 127.0.0.53:53: server misbehaving
+
+# Code retour : 1
+# Date : 2026-12-05T02:33:03+01:00
+# Commande : tailscale ping -c 3 noeud-b
+
+error looking up IP of "noeud-b": lookup noeud-b on 127.0.0.53:53: server misbehaving
+
+# Code retour : 1
+# Date : 2026-12-05T02:33:31+01:00
+# Commande : tailscale ping -c 3 noeud-b
+
+error looking up IP of "noeud-b": lookup noeud-b on 127.0.0.53:53: server misbehaving
+
+# Code retour : 1
+# Date : 2026-12-05T02:35:30+01:00
+# Commande : tailscale ping -c 3 noeud-b-1
+
+pong from noeud-b-1 (100.89.35.126) via DERP(mad) in 265ms
+pong from noeud-b-1 (100.89.35.126) via DERP(mad) in 145ms
+pong from noeud-b-1 (100.89.35.126) via DERP(mad) in 151ms
+direct connection not established
+
+# Code retour : 1

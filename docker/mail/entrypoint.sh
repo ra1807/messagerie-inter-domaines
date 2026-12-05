@@ -6,6 +6,7 @@ install -o root -g root -m 644 /config/postfix/reseaux_autorises.cidr /etc/postf
 install -o root -g root -m 644 /config/dovecot/dovecot.conf /etc/dovecot/dovecot.conf
 install -o root -g dovecot -m 640 /config/dovecot/users /etc/dovecot/users
 install -o root -g root -m 644 /config/filtrage/amavis.conf /etc/amavis/conf.d/50-user
+install -o root -g root -m 644 /config/postfix/tls_policy /etc/postfix/tls_policy
 mkdir -p /var/run/clamav /var/run/amavis
 chown clamav:clamav /var/run/clamav
 chown amavis:amavis /var/run/amavis

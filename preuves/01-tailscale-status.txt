@@ -1,0 +1,28 @@
+# Date : 2026-12-05T02:29:28+01:00
+# Commande : tailscale status
+
+100.99.134.119  noeud-a    elmesdir@                linux  -  
+100.89.35.126   noeud-b-1  userid:3473840504561812  linux  -  
+
+# Code retour : 0
+# Date : 2026-12-05T02:33:03+01:00
+# Commande : tailscale status
+
+100.99.134.119  noeud-a    elmesdir@                linux  -  
+100.89.35.126   noeud-b-1  userid:3473840504561812  linux  -  
+
+# Code retour : 0
+# Date : 2026-12-05T02:33:30+01:00
+# Commande : tailscale status
+
+100.99.134.119  noeud-a    elmesdir@                linux  -  
+100.89.35.126   noeud-b-1  userid:3473840504561812  linux  -  
+
+# Code retour : 0
+# Date : 2026-12-05T02:35:30+01:00
+# Commande : tailscale status
+
+100.99.134.119  noeud-a    elmesdir@                linux  -  
+100.89.35.126   noeud-b-1  userid:3473840504561812  linux  -  
+
+# Code retour : 0

@@ -1,7 +1,7 @@
 zone "organisation-a.test" {
     type primary;
     file "/etc/bind/zones/db.organisation-a.test";
-    allow-transfer { ${TS_IP_B}; };
+    allow-transfer { ${TS_IP_B}; 172.30.0.1; };
     also-notify { ${TS_IP_B}; };
 };
 

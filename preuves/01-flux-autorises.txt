@@ -1,0 +1,16 @@
+# Date : 2026-12-05T02:29:28+01:00
+# Commande : bash -c nc -zv $TS_IP_B 25; nc -zv $TS_IP_B 53
+
+nc: getaddrinfo for host "100.89.35.12-" port 25: Name or service not known
+nc: getaddrinfo for host "100.89.35.12-" port 53: Name or service not known
+
+# Code retour : 1
+# Date : 2026-12-05T02:33:03+01:00
+# Commande : bash -c nc -zv $TS_IP_B 25; nc -zv $TS_IP_B 53
+
+# Date : 2026-12-05T02:33:31+01:00
+# Commande : bash -c nc -zv $TS_IP_B 25; nc -zv $TS_IP_B 53
+
+# Date : 2026-12-05T02:35:33+01:00
+# Commande : bash -c nc -zv $TS_IP_B 25; nc -zv $TS_IP_B 53
+

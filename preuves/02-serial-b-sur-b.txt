@@ -1,0 +1,25 @@
+# Date : 2026-12-05T02:37:24+01:00
+# Commande : dig @100.89.35.12 organisation-b.test SOA +short
+
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.89.35.12 organisation-b.test SOA +short
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+
+# Code retour : 9
+# Date : 2026-12-05T02:47:27+01:00
+# Commande : dig @100.89.35.126 organisation-b.test SOA +short
+
+ns1.organisation-b.test. admin.organisation-b.test. 2026120501 3600 900 604800 300
+
+# Code retour : 0
+# Date : 2026-12-05T03:16:27+01:00
+# Commande : dig @100.89.35.126 organisation-b.test SOA +short
+
+ns1.organisation-b.test. admin.organisation-b.test. 2026120501 3600 900 604800 300
+
+# Code retour : 0

@@ -1,0 +1,112 @@
+# Date : 2026-12-05T02:35:54+01:00
+# Commande : bash -c echo '== serveur 100.99.134.119'; for d in organisation-a.test organisation-b.test; do dig @100.99.134.119  NS +short; dig @100.99.134.119  MX +short; dig @100.99.134.119 mail. A +short; done
+
+== serveur 100.99.134.119
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; no servers could be reached
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; no servers could be reached
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.99.134.119 mail. A +short
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; no servers could be reached
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; no servers could be reached
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.99.134.119 mail. A +short
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+
+# Code retour : 9
+# Date : 2026-12-05T02:35:54+01:00
+# Commande : bash -c echo '== serveur 100.89.35.12'; for d in organisation-a.test organisation-b.test; do dig @100.89.35.12  NS +short; dig @100.89.35.12  MX +short; dig @100.89.35.12 mail. A +short; done
+
+== serveur 100.89.35.12
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; no servers could be reached
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; no servers could be reached
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.89.35.12 mail. A +short
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; no servers could be reached
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; no servers could be reached
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+;; communications error to 100.89.35.12#53: timed out
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.89.35.12 mail. A +short
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+
+# Code retour : 9
+# Date : 2026-12-05T02:47:26+01:00
+# Commande : bash -c echo '== serveur 100.99.134.119'; for d in organisation-a.test organisation-b.test; do dig @100.99.134.119  NS +short; dig @100.99.134.119  MX +short; dig @100.99.134.119 mail. A +short; done
+
+== serveur 100.99.134.119
+
+# Code retour : 0
+# Date : 2026-12-05T02:47:26+01:00
+# Commande : bash -c echo '== serveur 100.89.35.126'; for d in organisation-a.test organisation-b.test; do dig @100.89.35.126  NS +short; dig @100.89.35.126  MX +short; dig @100.89.35.126 mail. A +short; done
+
+== serveur 100.89.35.126
+
+# Code retour : 0
+# Date : 2026-12-05T03:16:26+01:00
+# Commande : bash -c echo '== serveur 100.99.134.119'; for d in organisation-a.test organisation-b.test; do dig @100.99.134.119 organisation-b.test NS +short; dig @100.99.134.119 organisation-b.test MX +short; dig @100.99.134.119 mail.organisation-b.test A +short; done
+
+== serveur 100.99.134.119
+ns1.organisation-b.test.
+10 mail.organisation-b.test.
+100.89.35.126
+ns1.organisation-b.test.
+10 mail.organisation-b.test.
+100.89.35.126
+
+# Code retour : 0
+# Date : 2026-12-05T03:16:26+01:00
+# Commande : bash -c echo '== serveur 100.89.35.126'; for d in organisation-a.test organisation-b.test; do dig @100.89.35.126 organisation-b.test NS +short; dig @100.89.35.126 organisation-b.test MX +short; dig @100.89.35.126 mail.organisation-b.test A +short; done
+
+== serveur 100.89.35.126
+ns1.organisation-b.test.
+10 mail.organisation-b.test.
+100.89.35.126
+ns1.organisation-b.test.
+10 mail.organisation-b.test.
+100.89.35.126
+
+# Code retour : 0
