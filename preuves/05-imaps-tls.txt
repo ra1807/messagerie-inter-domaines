@@ -1,0 +1,10 @@
+# Date : 2026-12-05T01:35:25+01:00
+# Commande : bash -c openssl s_client -connect $TS_IP_B:993 -servername mail.organisation-b.test -CAfile certs/ca-b.crt -verify_hostname mail.organisation-b.test </dev/null 2>&1 | grep -e Protocol -e Cipher -e Verif
+
+Verification: OK
+Verified peername: mail.organisation-b.test
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Verify return code: 0 (ok)
+
+# Code retour : 0

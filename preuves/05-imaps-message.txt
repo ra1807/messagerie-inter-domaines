@@ -1,0 +1,20 @@
+Return-Path: <carole@organisation-b.test>
+Delivered-To: dave@organisation-b.test
+Received: from mail.organisation-b.test
+	by mail.organisation-b.test with LMTP
+	id 0llMKfpbE2ufAgAAHJqQ8A
+	(envelope-from <carole@organisation-b.test>)
+	for <dave@organisation-b.test>; Sat, 05 Dec 2026 00:34:02 +0000
+Received: from amine-HP-EliteBook-830-G7-Notebook-PC (unknown [172.31.0.1])
+	by mail.organisation-b.test (Postfix) with ESMTPSA id A23903433
+	for <dave@organisation-b.test>; Sat,  5 Dec 2026 00:34:02 +0000 (UTC)
+Date: Sat, 05 Dec 2026 01:34:02 +0100
+To: dave@organisation-b.test
+From: carole@organisation-b.test
+Subject: Test local B
+Message-Id: <20261205013402.079707@amine-HP-EliteBook-830-G7-Notebook-PC>
+X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+
+Bonjour Dave
+
+
