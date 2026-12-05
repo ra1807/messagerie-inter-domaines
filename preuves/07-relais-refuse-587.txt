@@ -1,0 +1,45 @@
+# Date : 2026-12-05T01:48:13+01:00
+# Commande : swaks --server 127.0.0.1 --port 587 --tls --from intrus@organisation-b.test --to cible@exemple-tiers.test
+
+=== Trying 127.0.0.1:587...
+=== Connected to 127.0.0.1.
+<-  220 mail.organisation-b.test ESMTP
+ -> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<-  250-mail.organisation-b.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> STARTTLS
+<-  220 2.0.0 Ready to start TLS
+=== TLS started with cipher TLSv1.3:TLS_AES_256_GCM_SHA384:256
+=== TLS client certificate not requested and not sent
+=== TLS no client certificate set
+=== TLS peer[0]   subject=[/CN=mail.organisation-b.test]
+===               commonName=[mail.organisation-b.test], subjectAltName=[DNS:mail.organisation-b.test, DNS:ns1.organisation-b.test] notAfter=[2027-03-05T00:02:55Z]
+=== TLS peer certificate failed CA verification (unable to get local issuer certificate), failed host verification (using host 127.0.0.1 to verify)
+ ~> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<~  250-mail.organisation-b.test
+<~  250-PIPELINING
+<~  250-SIZE 10240000
+<~  250-VRFY
+<~  250-ETRN
+<~  250-AUTH PLAIN LOGIN
+<~  250-ENHANCEDSTATUSCODES
+<~  250-8BITMIME
+<~  250-DSN
+<~  250 CHUNKING
+ ~> MAIL FROM:<intrus@organisation-b.test>
+<~  250 2.1.0 Ok
+ ~> RCPT TO:<cible@exemple-tiers.test>
+<~* 554 5.7.1 <unknown[172.31.0.1]>: Client host rejected: Access denied
+ ~> QUIT
+<~  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 24
