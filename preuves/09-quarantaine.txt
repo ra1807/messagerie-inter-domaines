@@ -1,0 +1,68 @@
+# Date : 2026-12-05T02:01:23+01:00
+# Commande : docker compose exec mail ls -l /var/lib/amavis/virusmails
+
+total 248
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 0
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 1
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 2
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 3
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 4
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 5
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 6
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 7
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 8
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 9
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 A
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 B
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 C
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 D
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 E
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 F
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 G
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 H
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 I
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 J
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 K
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 L
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 M
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 N
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 O
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 P
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 Q
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 R
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 S
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 T
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 U
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 V
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 W
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 X
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 Y
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 Z
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 a
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 b
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 c
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 d
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 e
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 f
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 g
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 h
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 i
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 j
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 k
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 l
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 m
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 n
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 o
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 p
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 q
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 r
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 s
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 t
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 u
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 v
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 w
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 x
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 y
+drwxr-x--- 2 amavis amavis 4096 Dec  5 00:55 z
+
+# Code retour : 0

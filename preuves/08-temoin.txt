@@ -1,0 +1,40 @@
+# Date : 2026-12-05T01:55:12+01:00
+# Commande : swaks --server 127.0.0.1 --port 25 --from test@organisation-a.test --to carole@organisation-b.test --header Subject: Compte rendu de reunion --body Bonjour Carole, voici le compte rendu de la reunion de jeudi. Cordialement.
+
+=== Trying 127.0.0.1:25...
+=== Connected to 127.0.0.1.
+<-  220 mail.organisation-b.test ESMTP
+ -> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<-  250-mail.organisation-b.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> MAIL FROM:<test@organisation-a.test>
+<-  250 2.1.0 Ok
+ -> RCPT TO:<carole@organisation-b.test>
+<-  250 2.1.5 Ok
+ -> DATA
+<-  354 End data with <CR><LF>.<CR><LF>
+ -> Date: Sat, 05 Dec 2026 01:55:12 +0100
+ -> To: carole@organisation-b.test
+ -> From: test@organisation-a.test
+ -> Subject: Compte rendu de reunion
+ -> Message-Id: <20261205015512.086019@amine-HP-EliteBook-830-G7-Notebook-PC>
+ -> X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+ -> 
+ -> Bonjour Carole, voici le compte rendu de la reunion de jeudi. Cordialement.
+ -> 
+ -> 
+ -> .
+<-  250 2.0.0 from MTA(smtp:[127.0.0.1]:10025): 250 2.0.0 Ok: queued as 3CD77342C
+ -> QUIT
+<-  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 0

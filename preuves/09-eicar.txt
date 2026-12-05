@@ -1,0 +1,6 @@
+# Date : 2026-12-05T02:01:23+01:00
+# Commande : swaks --server 127.0.0.1 --port 25 --from test@organisation-a.test --to carole@organisation-b.test --header Subject: Test EICAR --body Fichier de test en piece jointe --attach-type application/octet-stream --attach-name eicar.com.txt --attach @/tmp/eicar.com.txt
+
+*** Option processing error: file /tmp/eicar.com.txt not openable for option attach (No such file or directory)
+
+# Code retour : 1
