@@ -1,0 +1,54 @@
+name: messagerie-b
+services:
+  dns:
+    build: ./docker/dns
+    container_name: dns-b
+    restart: unless-stopped
+    ports:
+      - ${TS_IP_B}:53:53/udp
+      - ${TS_IP_B}:53:53/tcp
+    volumes:
+      - ./config/bind9:/etc/bind:ro
+      - bind-cache:/var/cache/bind
+    networks:
+      lan:
+        ipv4_address: 172.31.0.53
+    healthcheck:
+      test: ['CMD', 'dig', '@127.0.0.1', 'organisation-b.test', 'SOA', '+short']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+  mail:
+    build: ./docker/mail
+    container_name: mail-b
+    hostname: mail.organisation-b.test
+    restart: unless-stopped
+    dns:
+      - 172.31.0.53
+    depends_on:
+      dns:
+        condition: service_healthy
+    ports:
+      - ${TS_IP_B}:25:25
+      - ${TS_IP_B}:587:587
+      - ${TS_IP_B}:993:993
+    volumes:
+      - ./config:/config:ro
+      - ./secrets/mail:/etc/ssl/mail:ro
+      - maildata:/var/vmail
+    networks:
+      - lan
+    healthcheck:
+      test: ['CMD-SHELL', 'nc -z localhost 25 && nc -z localhost 993 && nc -z 127.0.0.1 10024']
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 90s
+networks:
+  lan:
+    ipam:
+      config:
+        - subnet: 172.31.0.0/24
+volumes:
+  bind-cache:
+  maildata:

@@ -1,0 +1,44 @@
+mail-b  | Dec 05 00:32:21 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:21 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:21 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:32:21 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<wGI7INhhlJl/AAAB>
+mail-b  | Dec 05 00:32:36 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:36 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:36 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:32:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<XZUiIdhhrN1/AAAB>
+mail-b  | Dec 05 00:32:52 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:52 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:32:52 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:32:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<6G8JIthhguJ/AAAB>
+mail-b  | Dec 05 00:33:07 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:07 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:07 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:33:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<JlPwIthhHpR/AAAB>
+mail-b  | Dec 05 00:33:22 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:22 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:22 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:33:22 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<j0zYI9hhcKF/AAAB>
+mail-b  | Dec 05 00:33:37 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:37 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:37 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:33:37 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<QkK/JNhhOsZ/AAAB>
+mail-b  | Dec 05 00:33:52 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:52 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:33:52 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:33:52 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=</UilJdhhzIB/AAAB>
+mail-b  | Dec 05 00:34:02 mail postfix/submission/smtpd[665]: warning: dict_nis_init: NIS domain name not set - NIS lookups disabled
+mail-b  | Dec 05 00:34:02 mail postfix/submission/smtpd[665]: connect from unknown[172.31.0.1]
+mail-b  | Dec 05 00:34:02 mail postfix/submission/smtpd[665]: Anonymous TLS connection established from unknown[172.31.0.1]: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits) key-exchange X25519 server-signature RSA-PSS (2048 bits) server-digest SHA256
+mail-b  | Dec 05 00:34:02 mail postfix/submission/smtpd[665]: A23903433: client=unknown[172.31.0.1], sasl_method=LOGIN, sasl_username=carole@organisation-b.test
+mail-b  | Dec 05 00:34:02 mail postfix/cleanup[669]: A23903433: message-id=<20261205013402.079707@amine-HP-EliteBook-830-G7-Notebook-PC>
+mail-b  | Dec 05 00:34:02 mail postfix/qmgr[116]: A23903433: from=<carole@organisation-b.test>, size=494, nrcpt=1 (queue active)
+mail-b  | Dec 05 00:34:02 mail postfix/submission/smtpd[665]: disconnect from unknown[172.31.0.1] ehlo=2 starttls=1 auth=1 mail=1 rcpt=1 data=1 quit=1 commands=8
+mail-b  | Dec 05 00:34:02 lmtp(671): Info: Connect from local
+mail-b  | Dec 05 00:34:02 lmtp(dave@organisation-b.test)<671><0llMKfpbE2ufAgAAHJqQ8A>: Info: msgid=<20261205013402.079707@amine-HP-EliteBook-830-G7-Notebook-PC>: saved mail to INBOX
+mail-b  | Dec 05 00:34:02 lmtp(671): Info: Disconnect from local: Logged out (state=READY)
+mail-b  | Dec 05 00:34:02 mail postfix/lmtp[670]: A23903433: to=<dave@organisation-b.test>, relay=mail.organisation-b.test[private/dovecot-lmtp], delay=0.05, delays=0.01/0.01/0.01/0.02, dsn=2.0.0, status=sent (250 2.0.0 <dave@organisation-b.test> 0llMKfpbE2ufAgAAHJqQ8A Saved)
+mail-b  | Dec 05 00:34:02 mail postfix/qmgr[116]: A23903433: removed
+mail-b  | Dec 05 00:34:07 mail postfix/smtpd[125]: connect from localhost[127.0.0.1]
+mail-b  | Dec 05 00:34:07 mail postfix/smtpd[125]: lost connection after CONNECT from localhost[127.0.0.1]
+mail-b  | Dec 05 00:34:07 mail postfix/smtpd[125]: disconnect from localhost[127.0.0.1] commands=0/0
+mail-b  | Dec 05 00:34:07 imap-login: Info: Disconnected: Connection closed (no auth attempts in 0 secs): user=<>, rip=127.0.0.1, lip=127.0.0.1, TLS handshaking: Connection closed, session=<1Z6MJthhmN1/AAAB>

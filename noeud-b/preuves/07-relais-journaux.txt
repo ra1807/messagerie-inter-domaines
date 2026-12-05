@@ -1,0 +1,2 @@
+mail-b  | Dec 05 00:48:13 mail postfix/smtpd[117]: NOQUEUE: reject: RCPT from unknown[172.31.0.1]: 554 5.7.1 <cible@exemple-tiers.test>: Relay access denied; from=<intrus@organisation-b.test> to=<cible@exemple-tiers.test> proto=ESMTP helo=<amine-HP-EliteBook-830-G7-Notebook-PC>
+mail-b  | Dec 05 00:48:13 mail postfix/submission/smtpd[135]: NOQUEUE: reject: RCPT from unknown[172.31.0.1]: 554 5.7.1 <unknown[172.31.0.1]>: Client host rejected: Access denied; from=<intrus@organisation-b.test> to=<cible@exemple-tiers.test> proto=ESMTP helo=<amine-HP-EliteBook-830-G7-Notebook-PC>

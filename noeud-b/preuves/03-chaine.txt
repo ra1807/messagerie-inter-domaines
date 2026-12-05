@@ -1,0 +1,6 @@
+# Date : 2026-12-05T01:03:19+01:00
+# Commande : openssl verify -CAfile certs/ca-b.crt secrets/mail/mail.crt
+
+secrets/mail/mail.crt: OK
+
+# Code retour : 0

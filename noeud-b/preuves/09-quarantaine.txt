@@ -1,0 +1,7 @@
+# Date : 2026-12-05T02:03:07+01:00
+# Commande : docker compose exec mail find /var/lib/amavis/virusmails -type f -ls
+
+    13522      4 -rw-r-----   1 amavis   amavis        602 Dec  5 00:55 /var/lib/amavis/virusmails/U/spam-UxBjFoTke-zo.gz
+    13454      4 -rw-r-----   1 amavis   amavis       1650 Dec  5 01:03 /var/lib/amavis/virusmails/h/virus-hQOpD-_P1uD8
+
+# Code retour : 0

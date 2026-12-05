@@ -1,0 +1,65 @@
+# Date : 2026-12-05T01:34:02+01:00
+# Commande : swaks --server 127.0.0.1 --port 587 --tls --auth LOGIN --auth-user carole@organisation-b.test --auth-hide-password --from carole@organisation-b.test --to dave@organisation-b.test --header Subject: Test local B --body Bonjour Dave
+
+=== Trying 127.0.0.1:587...
+=== Connected to 127.0.0.1.
+<-  220 mail.organisation-b.test ESMTP
+ -> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<-  250-mail.organisation-b.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> STARTTLS
+<-  220 2.0.0 Ready to start TLS
+=== TLS started with cipher TLSv1.3:TLS_AES_256_GCM_SHA384:256
+=== TLS client certificate not requested and not sent
+=== TLS no client certificate set
+=== TLS peer[0]   subject=[/CN=mail.organisation-b.test]
+===               commonName=[mail.organisation-b.test], subjectAltName=[DNS:mail.organisation-b.test, DNS:ns1.organisation-b.test] notAfter=[2027-03-05T00:02:55Z]
+=== TLS peer certificate failed CA verification (unable to get local issuer certificate), failed host verification (using host 127.0.0.1 to verify)
+ ~> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<~  250-mail.organisation-b.test
+<~  250-PIPELINING
+<~  250-SIZE 10240000
+<~  250-VRFY
+<~  250-ETRN
+<~  250-AUTH PLAIN LOGIN
+<~  250-ENHANCEDSTATUSCODES
+<~  250-8BITMIME
+<~  250-DSN
+<~  250 CHUNKING
+ ~> AUTH LOGIN
+<~  334 VXNlcm5hbWU6
+ ~> Y2Fyb2xlQG9yZ2FuaXNhdGlvbi1iLnRlc3Q=
+<~  334 UGFzc3dvcmQ6
+ ~> UFJPVklERURfQlVUX1JFTU9WRUQ=
+<~  235 2.7.0 Authentication successful
+ ~> MAIL FROM:<carole@organisation-b.test>
+<~  250 2.1.0 Ok
+ ~> RCPT TO:<dave@organisation-b.test>
+<~  250 2.1.5 Ok
+ ~> DATA
+<~  354 End data with <CR><LF>.<CR><LF>
+ ~> Date: Sat, 05 Dec 2026 01:34:02 +0100
+ ~> To: dave@organisation-b.test
+ ~> From: carole@organisation-b.test
+ ~> Subject: Test local B
+ ~> Message-Id: <20261205013402.079707@amine-HP-EliteBook-830-G7-Notebook-PC>
+ ~> X-Mailer: swaks v20240103.0 jetmore.org/john/code/swaks/
+ ~> 
+ ~> Bonjour Dave
+ ~> 
+ ~> 
+ ~> .
+<~  250 2.0.0 Ok: queued as A23903433
+ ~> QUIT
+<~  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 0

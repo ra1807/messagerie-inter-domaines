@@ -1,0 +1,19 @@
+# Date : 2026-12-05T02:38:30+01:00
+# Commande : dig @100.99.134.119 organisation-a.test SOA
+
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+;; communications error to 100.99.134.119#53: connection refused
+
+; <<>> DiG 9.20.24-1ubuntu0.5-Ubuntu <<>> @100.99.134.119 organisation-a.test SOA
+; (1 server found)
+;; global options: +cmd
+;; no servers could be reached
+
+# Code retour : 9
+# Date : 2026-12-05T02:47:26+01:00
+# Commande : dig @100.99.134.119 organisation-a.test SOA +short
+
+ns1.organisation-a.test. admin.organisation-a.test. 2026113001 3600 900 604800 300
+
+# Code retour : 0

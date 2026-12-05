@@ -1,0 +1,26 @@
+# Date : 2026-12-05T01:48:13+01:00
+# Commande : swaks --server 127.0.0.1 --port 25 --from intrus@organisation-b.test --to cible@exemple-tiers.test --header Subject: Test relais
+
+=== Trying 127.0.0.1:25...
+=== Connected to 127.0.0.1.
+<-  220 mail.organisation-b.test ESMTP
+ -> EHLO amine-HP-EliteBook-830-G7-Notebook-PC
+<-  250-mail.organisation-b.test
+<-  250-PIPELINING
+<-  250-SIZE 10240000
+<-  250-VRFY
+<-  250-ETRN
+<-  250-STARTTLS
+<-  250-ENHANCEDSTATUSCODES
+<-  250-8BITMIME
+<-  250-DSN
+<-  250 CHUNKING
+ -> MAIL FROM:<intrus@organisation-b.test>
+<-  250 2.1.0 Ok
+ -> RCPT TO:<cible@exemple-tiers.test>
+<** 554 5.7.1 <cible@exemple-tiers.test>: Relay access denied
+ -> QUIT
+<-  221 2.0.0 Bye
+=== Connection closed with remote host.
+
+# Code retour : 24
